@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Separating prediction from attribution in DNA foundation models for horizontal gene transfer detection"
+title: "Decoupling benchmark accuracy from information attribution in genomic foundation models"
 authors:
   - family-names: "Hu"
     given-names: "Jingjing"
