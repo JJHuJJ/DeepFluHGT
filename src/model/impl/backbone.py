@@ -154,7 +154,7 @@ class GlobalEncoder(BaseDNAEncoder):
                 print(f"[GlobalEncoder] load NTv3-pre weights: {pretrained_path} "
                       f"(hidden={nt_dim}→{hidden_dim})")
             except Exception as e:
-                import os
+                
                 if os.environ.get("DEEPFLUHGT_ALLOW_FALLBACK", "").lower() not in ("1", "true", "yes"):
                     raise RuntimeError(
                         f"[GlobalEncoder] NTv3 pretrained load failed: {e}. "
