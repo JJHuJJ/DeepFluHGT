@@ -144,7 +144,7 @@ python src/DeepFluHGT.py train --config configs/contig_500k_m3.yaml
 
 **Freeze contract**: Encoder weights are permanently frozen by unreachable-code assertion at startup and verified bit-identical across all epochs. Every checkpoint embeds contract metadata (backbone/config/dataset-manifest SHA-256 hashes, parameter counts, freeze status).
 
-**Multi-seed exploratory runs**：
+**Multi-seed exploratory runs**:
 All training runs share the same `src/DeepFluHGT.py train` entry point (`src/utils/impl/seed.py`). To run additional training seeds (e.g., `seed 43` or `seed 45`; Supplementary Note 13), set `training.seed` in `configs/contig_500k*.yaml` (defaults to `42` when omitted) while keeping `simulator.seed: 42` and the fixed dataset-level M3 permutation cache unchanged.
 
 ## Evaluation
