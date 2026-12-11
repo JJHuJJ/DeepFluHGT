@@ -1,6 +1,6 @@
 # DeepFluHGT — Frozen-Representation Attribution Audit
 
-Code release for: **"Evaluating information attribution in genomic foundation models for horizontal gene transfer detection"** (manuscript in submission; code released for reproducibility).
+Code release for: **"Decoupling benchmark accuracy from information attribution in genomic foundation models"** (manuscript under review at *Signal Transduction and Targeted Therapy*; code released for reproducibility).
 
 ## Overview
 
@@ -206,7 +206,7 @@ licenses. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for details.
 Jingjing Hu (jjhu24@m.fudan.edu.cn)
 Shanghai Institute of Infectious Disease and Biosecurity, Fudan University, Shanghai, China
 
-Corresponding author: Weibing Wang (wwb@fudan.edu.cn), School of Public Health, Fudan University, Shanghai, China
+Corresponding authors: Mingquan Chen (mingquanchen@fudan.edu.cn), Weibing Wang (wwb@fudan.edu.cn), and Chenglong Xiong (xiongchenglong@fudan.edu.cn), Fudan University, Shanghai, China
 
 
 ## Reproducibility entry points
@@ -219,10 +219,10 @@ Corresponding author: Weibing Wang (wwb@fudan.edu.cn), School of Public Health, 
 If you use this software, please cite it as below (the "Cite this repository"
 button provides the same citation generated from `CITATION.cff`):
 
-> Hu, J., Hu, S., Sun, Z. et al. *Evaluating information attribution in genomic foundation models for horizontal gene transfer detection* (v1.1)
+> Hu, J., Hu, S., Sun, Z. et al. *Decoupling benchmark accuracy from information attribution in genomic foundation models* (v1.1)
 > [Computer software]. GitHub (2026). https://github.com/JJHuJJ/DeepFluHGT
 
 The simulated benchmark dataset is archived separately:
 
-> Hu, J., Hu, S., Sun, Z. et al. *Evaluating information attribution in genomic foundation models for horizontal gene transfer detection* [Data set].
+> Hu, J., Hu, S., Sun, Z. et al. *Decoupling benchmark accuracy from information attribution in genomic foundation models* [Data set].
 > Zenodo (2026). https://doi.org/10.5281/zenodo.23473128
